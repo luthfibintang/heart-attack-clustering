@@ -1,0 +1,16 @@
+================================================================================
+HEART ATTACK PATIENT CLUSTERING - INSIGHTS SUMMARY
+================================================================================
+
+Total Patients: 63,501
+Number of Clusters: 4
+Clustering Quality (Silhouette Score): 0.0440
+
+RISK STRATIFICATION:
+--------------------------------------------------------------------------------
+Medium-Low Risk: 12,520 patients ( 19.7%)
+Medium-High Risk: 13,427 patients ( 21.1%)
+Medium Risk    : 11,059 patients ( 17.4%)
+Low Risk       : 26,495 patients ( 41.7%)
+
+================================================================================
